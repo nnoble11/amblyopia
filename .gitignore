@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/stl10_binary/
+data/stl10_binary.tar.gz
+*.pth
+.DS_Store
+venv/
+.env
